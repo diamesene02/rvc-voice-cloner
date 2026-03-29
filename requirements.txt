@@ -1,0 +1,43 @@
+# Gradio + HuggingFace
+gradio==4.44.0
+spaces
+huggingface_hub>=0.23.0
+
+# PyTorch (ZeroGPU compatible)
+torch==2.5.1
+torchaudio==2.5.1
+torchvision==0.20.1
+
+# Audio processing
+librosa==0.10.2.post1
+soundfile==0.12.1
+scipy>=1.11.0
+numpy<2.0
+soxr
+noisereduce
+ffmpeg-python>=0.2.0
+pedalboard
+
+# RVC dependencies
+faiss-cpu==1.9.0.post1
+torchcrepe
+torchfcpe
+einops
+transformers==4.44.2
+
+# Demucs (stem separation)
+demucs
+
+# Pitch extraction
+praat-parselmouth
+
+# ML utilities
+tqdm
+pyyaml
+requests
+numba
+
+# Misc
+tensorboard
+tensorboardX
+stftpitchshift
